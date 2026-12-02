@@ -1,0 +1,5 @@
+mod credential_definition;
+mod credential_definition_data_transfer_object;
+
+pub use credential_definition::CredentialDefinition;
+pub use credential_definition_data_transfer_object::CredentialDefinitionDataTransferObject;
